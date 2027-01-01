@@ -6,13 +6,14 @@ I'm learning C from the ground up. This repo records my lessons, practice progra
 - [Roadmap](#roadmap)
 - [Lesson 1: Basics](#lesson-1-basics)
 - [Lesson 2: Operators, input and logic](#lesson-2-operators-input-and-logic)
+- [Lesson 3: Conditionals and loops](#lesson-3-conditionals-and-loops)
 - [How to run](#how-to-run)
 - [Repository structure](#repository-structure)
 - [Next goals](#next-goals)
 
 ## Roadmap
 
-<img src="assets/roadmap.svg" alt="Nine-step roadmap; first three steps covered" width="100%">
+<img src="assets/roadmap.svg" alt="Nine-step roadmap; first five steps covered" width="100%">
 
 ## Lesson 1: Basics
 
@@ -48,6 +49,18 @@ My programs started reading input and checking conditions. [Read my notes](02-op
 | [Admission checker](02-operators-and-input/exercises/06_admission_checker.c) | `&&`, `\|\|`, `!` |
 | [Mini ATM](02-operators-and-input/exercises/07_mini_atm.c) | Everything above |
 
+## Lesson 3: Conditionals and loops
+
+My programs can now make decisions and repeat actions. [Read my notes](03-conditionals-and-loops/README.md).
+
+| Program | What I practice |
+|---|---|
+| [if_else.c](03-conditionals-and-loops/if_else.c) | Grading with `else if` |
+| [nested_if_else.c](03-conditionals-and-loops/nested_if_else.c) | Admission rules |
+| [while_loop.c](03-conditionals-and-loops/while_loop.c) | Odd numbers from 1 to 999 |
+| [do_while_loop.c](03-conditionals-and-loops/do_while_loop.c) | Baking cookies |
+| [for_loop.c](03-conditionals-and-loops/for_loop.c) | Counting 1,000 cakes |
+
 ## How to run
 
 You need a C compiler such as GCC. From the repository folder:
@@ -77,45 +90,14 @@ c-learning-journey/
 ├── assets/                  # README graphics
 ├── 01-basics/
 │   └── challenges/
-└── 02-operators-and-input/
-    ├── lessons/
-    └── exercises/
+├── 02-operators-and-input/
+│   ├── lessons/
+│   └── exercises/
+└── 03-conditionals-and-loops/
 ```
 
 ## Next goals
-1. Level 3 — Control Flow
-   - if, else if, else
-   - Nested conditions
-   - switch
-   - while, do-while, for
-   - break and continue
-2. Level 4 — Arrays and Strings
-   - One-dimensional arrays
-   - Multidimensional arrays
-   - String declaration and manipulation
-   - strlen(), strcmp(), strcpy()
-3. Level 5 — Functions
-   - Function declaration and definition
-   - Parameters and arguments
-   - Return values
-   - Scope and local/global variables
-   - Recursion
-4. Level 6 — Pointers and Memory
-   - Pointer declaration
-   - Address-of &
-   - Dereferencing *
-   - Pointer arithmetic
-   - Arrays and pointers
-   - malloc(), calloc(), realloc(), free()
-5. Level 7 — Advanced C
-   - Structures and unions
-   - Enumerations
-   - File handling
-   - Header files
-   - Preprocessor directives
-   - Dynamic memory management
-6. Level 8 — Data Structures and Algorithms
-   - Linked lists
-   - Stacks and queues
-   - Searching and sorting
-   - Algorithm complexity
+- [ ] Use `switch` for menu choices
+- [ ] Check that `scanf` succeeded
+- [ ] Organize code with functions
+- [ ] Learn arrays
