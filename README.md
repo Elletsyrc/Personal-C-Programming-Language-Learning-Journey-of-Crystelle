@@ -15,6 +15,7 @@ I'm learning C from the ground up. This repo holds my programs and notes.
 | [hello_world.c](01-basics/hello_world.c) | Program structure, `printf` |
 | [variables.c](01-basics/variables.c) | Integer variables, `%d`, addition |
 | [escape_sequences.c](01-basics/escape_sequences.c) | Escape sequences |
+| [data_types.c](01-basics/data_types.c) | `float`, `double`, `char`, `bool` |
 
 **Next up:** reading input with `scanf`, to add two numbers typed by the user.
 

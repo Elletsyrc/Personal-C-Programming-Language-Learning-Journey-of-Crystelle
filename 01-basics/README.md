@@ -33,3 +33,15 @@ Specifiers go inside the format string.
 printf("Number: %d\n", a);       // correct
 printf("Number: ", "%d", a);     // wrong: the number is never printed
 ```
+
+## Data types
+| Type | Example | Specifier |
+|---|---|---|
+| `int` | `3` | `%d` |
+| `float` | `9.5f` | `%f` |
+| `double` | `3.1415` | `%f` |
+| `char` | `'A'` | `%c` |
+| `bool` | `true` | `%d` (prints 1 or 0) |
+
+- `bool`, `true` and `false` need `#include <stdbool.h>` (before C23).
+- `%.2f` shows 2 decimal places.
