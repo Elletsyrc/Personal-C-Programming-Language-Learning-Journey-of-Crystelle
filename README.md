@@ -83,7 +83,39 @@ c-learning-journey/
 ```
 
 ## Next goals
-- [ ] Make decisions with `if`, `else` and `switch`
-- [ ] Check that `scanf` succeeded
-- [ ] Repeat actions with loops
-- [ ] Organize code with functions
+1. Level 3 — Control Flow
+   - if, else if, else
+   - Nested conditions
+   - switch
+   - while, do-while, for
+   - break and continue
+2. Level 4 — Arrays and Strings
+   - One-dimensional arrays
+   - Multidimensional arrays
+   - String declaration and manipulation
+   - strlen(), strcmp(), strcpy()
+3. Level 5 — Functions
+   - Function declaration and definition
+   - Parameters and arguments
+   - Return values
+   - Scope and local/global variables
+   - Recursion
+4. Level 6 — Pointers and Memory
+   - Pointer declaration
+   - Address-of &
+   - Dereferencing *
+   - Pointer arithmetic
+   - Arrays and pointers
+   - malloc(), calloc(), realloc(), free()
+5. Level 7 — Advanced C
+   - Structures and unions
+   - Enumerations
+   - File handling
+   - Header files
+   - Preprocessor directives
+   - Dynamic memory management
+6. Level 8 — Data Structures and Algorithms
+   - Linked lists
+   - Stacks and queues
+   - Searching and sorting
+   - Algorithm complexity
