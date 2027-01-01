@@ -4,7 +4,7 @@ I'm learning C from the ground up. This repo holds my programs and notes.
 
 ## Roadmap
 
-<img src="assets/roadmap.svg" alt="Nine-step roadmap; currently on step 1, syntax and output" width="100%">
+<img src="assets/roadmap.svg" alt="Nine-step roadmap; first three steps covered" width="100%">
 
 ## Lesson 1: Syntax and output
 
@@ -26,7 +26,11 @@ I'm learning C from the ground up. This repo holds my programs and notes.
 | [Memory detective](01-basics/challenges/03_memory_detective.c) | `%p`, `%zu`, `sizeof` |
 | [Mini calculator](01-basics/challenges/04_mini_calculator.c) | Arithmetic operators |
 
-**Next up:** reading input with `scanf`, to add two numbers typed by the user.
+## Lesson 2: Operators, input and logic
+
+[Notes](02-operators-and-input/README.md) · [Lessons](02-operators-and-input/lessons) · [Exercises](02-operators-and-input/exercises), from Candy Distributor to Mini ATM
+
+**Next up:** `if`, `else` and `switch`.
 
 ## How to run
 
