@@ -17,6 +17,15 @@ I'm learning C from the ground up. This repo holds my programs and notes.
 | [escape_sequences.c](01-basics/escape_sequences.c) | Escape sequences |
 | [data_types.c](01-basics/data_types.c) | `float`, `double`, `char`, `bool` |
 
+## Challenges
+
+| Challenge | What I practice |
+|---|---|
+| [Personal information](01-basics/challenges/01_personal_information.c) | `%s`, `%d`, `%c`, `%f`, `bool` |
+| [Number converter](01-basics/challenges/02_number_converter.c) | `%o`, `%x`, `%X` |
+| [Memory detective](01-basics/challenges/03_memory_detective.c) | `%p`, `%zu`, `sizeof` |
+| [Mini calculator](01-basics/challenges/04_mini_calculator.c) | Arithmetic operators |
+
 **Next up:** reading input with `scanf`, to add two numbers typed by the user.
 
 ## How to run

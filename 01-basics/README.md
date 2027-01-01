@@ -45,3 +45,9 @@ printf("Number: ", "%d", a);     // wrong: the number is never printed
 
 - `bool`, `true` and `false` need `#include <stdbool.h>` (before C23).
 - `%.2f` shows 2 decimal places.
+
+## From the challenges
+- `%o` prints octal; `%x` and `%X` print lowercase and uppercase hex.
+- `&a` is the address of `a`; print it with `%p` and `(void *)`.
+- `sizeof` gives a size in bytes; print it with `%zu`.
+- Integer division drops the fraction: `3 / 2` is `1`.
