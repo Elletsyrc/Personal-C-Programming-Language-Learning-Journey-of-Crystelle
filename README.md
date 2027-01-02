@@ -2,20 +2,27 @@
 
 I'm learning C from the ground up. This repo records my lessons, practice programs, challenges and notes, so I can review them and see how I'm improving.
 
-## Contents
-- [Roadmap](#roadmap)
+<p align="center"><b>📘 4 lessons</b> &nbsp;•&nbsp; <b>🧩 Challenges and exercises</b> &nbsp;•&nbsp; <b>🚀 Next: arrays</b></p>
+
+---
+
+## 🧭 Contents
+- [Roadmap](#️-roadmap)
 - [Lesson 1: Basics](#lesson-1-basics)
 - [Lesson 2: Operators, input and logic](#lesson-2-operators-input-and-logic)
 - [Lesson 3: Conditionals and loops](#lesson-3-conditionals-and-loops)
-- [How to run](#how-to-run)
-- [Repository structure](#repository-structure)
-- [Next goals](#next-goals)
+- [Lesson 4: Functions](#lesson-4-functions)
+- [How to run](#️-how-to-run)
+- [Repository structure](#-repository-structure)
+- [Next goals](#-next-goals)
 
-## Roadmap
+## 🗺️ Roadmap
 
-<img src="assets/roadmap.svg" alt="Nine-step roadmap; first five steps covered" width="100%">
+<img src="assets/roadmap.svg" alt="Nine-step roadmap; first six steps covered" width="100%">
 
 ## Lesson 1: Basics
+
+<img src="assets/lesson1.svg" alt="" width="100%">
 
 I learned how a C program is put together, how to store values and how to print them. [Read my notes](01-basics/README.md).
 
@@ -37,6 +44,8 @@ I learned how a C program is put together, how to store values and how to print 
 
 ## Lesson 2: Operators, input and logic
 
+<img src="assets/lesson2.svg" alt="" width="100%">
+
 My programs started reading input and checking conditions. [Read my notes](02-operators-and-input/README.md) or browse the [short lesson examples](02-operators-and-input/lessons).
 
 | Exercise | What I practice |
@@ -51,6 +60,8 @@ My programs started reading input and checking conditions. [Read my notes](02-op
 
 ## Lesson 3: Conditionals and loops
 
+<img src="assets/lesson3.svg" alt="" width="100%">
+
 My programs can now make decisions and repeat actions. [Read my notes](03-conditionals-and-loops/README.md).
 
 | Program | What I practice |
@@ -61,7 +72,21 @@ My programs can now make decisions and repeat actions. [Read my notes](03-condit
 | [do_while_loop.c](03-conditionals-and-loops/do_while_loop.c) | Baking cookies |
 | [for_loop.c](03-conditionals-and-loops/for_loop.c) | Counting 1,000 cakes |
 
-## How to run
+## Lesson 4: Functions
+
+<img src="assets/lesson4.svg" alt="" width="100%">
+
+I learned to split programs into reusable pieces. [Read my notes](04-functions/README.md).
+
+| Program | What I practice |
+|---|---|
+| [simple_function](04-functions/simple_function.c) | Defining and calling |
+| [function_declaration](04-functions/function_declaration.c) | Declaring before use |
+| [cake_calculator](04-functions/cake_calculator.c) | Parameters and return values |
+| [pizza_calculator](04-functions/pizza_calculator.c) | Rounding up |
+| [void_vs_return](04-functions/void_vs_return.c) | `void` compared with `return` |
+
+## ▶️ How to run
 
 You need a C compiler such as GCC. From the repository folder:
 
@@ -83,7 +108,7 @@ Remaining balance: PHP 800
 Remainder when divided by 100: 0
 ```
 
-## Repository structure
+## 📂 Repository structure
 
 ```text
 c-learning-journey/
@@ -93,11 +118,15 @@ c-learning-journey/
 ├── 02-operators-and-input/
 │   ├── lessons/
 │   └── exercises/
-└── 03-conditionals-and-loops/
+├── 03-conditionals-and-loops/
+└── 04-functions/
 ```
 
-## Next goals
+## 🎯 Next goals
 - [ ] Use `switch` for menu choices
 - [ ] Check that `scanf` succeeded
-- [ ] Organize code with functions
 - [ ] Learn arrays
+
+---
+
+<p align="center"><i>One byte at a time.</i></p>
